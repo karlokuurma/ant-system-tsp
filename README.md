@@ -3,8 +3,11 @@ Ant System implementation in Python. Written as part of a [bachelor's thesis](ht
 
 ## Project structure
 `ant_system_plain.py` plain Python implementation.
+
 `ant_system_plot.py` plotting version of the implementation.
+
 `plotter.py` plotter module for the plotting version.
+
 `instances/` for .tsp problem instances.
 
 ## Requirements
@@ -60,4 +63,4 @@ The repository version includes some changes from the implementation in the thes
 ## AI usage
 `ant_system_plain.py` is human written implementation of Ant System. 
 
-`ant_system_plot.py` and `plotter.py` add mostly vibe coded plotting utility to `ant_system_plain.py`.
+`ant_system_plot.py` and `plotter.py` add mostly vibe coded plotting utility to `ant_system_plain.py`. Core functionality is still the same as in `ant_system_plain.py`.
